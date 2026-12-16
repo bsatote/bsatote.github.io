@@ -8,7 +8,7 @@ comments: false
 
 Hi!
 
-I am currently a Research Fellow at [WMG](https://warwick.ac.uk/fac/sci/wmg/) and have completed PhD at [SIP Lab](https://warwick.ac.uk/fac/sci/dcs/research/siplab/) at the [University of Warwick](https://warwick.ac.uk/fac/sci/dcs/people/u2191514), under the supervision of [Dr. Victor Sanchez](https://www.dcs.warwick.ac.uk/~vsanchez/Victor_Sanchez/Victor_Sanchez.html). 
+I am currently working as a Research Fellow at [WMG](https://warwick.ac.uk/fac/sci/wmg/) and have completed my PhD at [SIP Lab](https://warwick.ac.uk/fac/sci/dcs/research/siplab/) at the [University of Warwick](https://warwick.ac.uk/fac/sci/dcs/people/u2191514), under the supervision of [Dr. Victor Sanchez](https://www.dcs.warwick.ac.uk/~vsanchez/Victor_Sanchez/Victor_Sanchez.html). 
 
 My research interests lie in Machine Learning (ML), Explainable AI (xAI), Computer Vision, and Probabilistic ML, but are not limited to these areas. More specifically, I am interested in using xAI to understand deepfakes and develop explainable approaches for their detection, extending beyond biometrics to broader applications in multimedia forensics. I am also particularly interested in exploring metaphysics through the lens of xAI, bridging the gap between AI, science, and philosophical understanding. Additionally, I have been involved in research projects in medical imaging. I would be delighted to connect with researchers from related or interdisciplinary fields and contribute to collaborative research initiatives.
 

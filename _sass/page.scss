@@ -751,14 +751,12 @@ $button-size: 1.5rem;
 /* Flag counter in left sidebar */
 .sidebar-counter {
   margin-top: 15px;
-  max-width: 125px;
+  width: 100%;          // fill the full sidebar column
   img {
     width: 100%;
+    max-width: none;
     height: auto;
     display: block;
-  }
-  @media #{$large} {
-    max-width: 150px;
   }
 }
 

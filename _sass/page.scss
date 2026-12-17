@@ -747,3 +747,24 @@ $button-size: 1.5rem;
 #goog-wm-sb {
 	@extend .btn;
 }
+
+/* Flag counter in left sidebar */
+.sidebar-counter {
+  margin-top: 15px;
+  max-width: 125px;
+  img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  @media #{$large} {
+    max-width: 150px;
+  }
+}
+
+/* Hide footer counter when the sidebar is visible */
+.footer-counter {
+  @media #{$small} {
+    display: none;
+  }
+}

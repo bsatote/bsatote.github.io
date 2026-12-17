@@ -103,7 +103,26 @@ function wnTab(e, id){
 
 
 <table align="center" class='affl-pic'> 
+   <tr>
+        <td>
+            <a href="https://warwick.ac.uk/fac/sci/wmg/">
+            <img src="/images/wmg.jpg" width="100" height="100"></a>
+        </td>
+        <td>
+            <a href="http://www.capgemini.com/in-en/careers/lets-connect/our-offices/capgemini-pune/">
+            <img src="/images/cg-1.jpeg" width="100" height="100"></a>
+        </td>
+         <td>
+            <a href="http://nosmsje.gov.in/">
+            <img src="/images/india.jpg" width="100" height="100"></a>
+        </td>
+    </tr>
     <tr>
+        <td>WMG, University of Warwick<br>2026</td>
+        <td>CapGemini, India<br>2018-2021</td>
+        <td>National Overseas Scholarship, India</td>
+    </tr>  
+  <tr>
         <td>
             <a href="http://warwick.ac.uk/">
             <img src="/images/ww.png" width="100" height="100"></a>
@@ -122,18 +141,5 @@ function wnTab(e, id){
         <td>MIT Pune, India<br>2014-2016</td>
         <td>RTMNU, India<br>2009-2013</td>
     </tr>
-    <tr>
-        <td>
-            <a href="http://nosmsje.gov.in/">
-            <img src="/images/india.jpg" width="100" height="100"></a>
-        </td>
-        <td>
-            <a href="http://www.capgemini.com/in-en/careers/lets-connect/our-offices/capgemini-pune/">
-            <img src="/images/cg-1.jpeg" width="100" height="100"></a>
-        </td>
-    </tr>
-    <tr>
-        <td>National Overseas Scholarship, India</td>
-        <td>CapGemini, India<br>2018-2021</td>
-    </tr>
+   
 </table>

@@ -8,7 +8,7 @@ comments: false
 
 My research interests include Machine Learning (ML), Explainable AI (xAI), Computer Vision, Graph Neural Networks, and Probabilistic ML, but are not limited to these areas.
 
-More specifically, I am interested in applying xAI to understand deepfakes and develop approaches for their detection. My broader research interests extend to various areas of multimedia forensics, including biometrics, art and cultural property forensics, vehicles, document and identity (ID) forensics, and scene reconstruction and measurement.
+More specifically, I am interested in applying xAI to understand deepfakes and develop approaches for their detection. My broader research interests extend to various areas of multimedia forensics, including biometrics, art and cultural property forensics, vehicles, document and identity (ID) forensics.
 
 Additionally, I have been involved in medical imaging research, particularly focusing on ultrasound images and videos.
 

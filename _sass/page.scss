@@ -759,7 +759,7 @@ $button-size: 1.5rem;
     display: block;
   }
   @media #{$large} {
-    width: 130%;        // overhangs into the right-hand gap
+    width: 100%;        // overhangs into the right-hand gap
   }
 }
 

@@ -753,13 +753,13 @@ $button-size: 1.5rem;
   margin-top: 15px;
   width: 100%;
   img {
-    width: 120%;
+    width: 100%;
     max-width: none;
     height: auto;
     display: block;
   }
   @media #{$large} {
-    width: 150%;        // overhangs into the right-hand gap
+    width: 130%;        // overhangs into the right-hand gap
   }
 }
 
